@@ -83,12 +83,12 @@ export function LoginScreen({ onLogin, onMicrosoftLogin, onForgot }: LoginScreen
           <form className="auth-form" onSubmit={submitLogin}>
             <label className="form-field">
               <span>Email sinh viên</span>
-              <input type="email" name="email" autoComplete="username" placeholder="tenban@st.neu.edu.vn" required disabled={busy} />
+              <input type="email" name="email" autoComplete="username" defaultValue="admin@gmail.com" placeholder="tenban@st.neu.edu.vn" required disabled={busy} />
             </label>
             <label className="form-field">
               <span>Mật khẩu</span>
               <span className="password-field">
-                <input type={showPassword ? "text" : "password"} name="password" autoComplete="current-password" placeholder="Nhập mật khẩu" required minLength={6} disabled={busy} />
+                <input type={showPassword ? "text" : "password"} name="password" autoComplete="current-password" defaultValue="111111" placeholder="Nhập mật khẩu" required minLength={6} disabled={busy} />
                 <button className="password-toggle" type="button" onClick={() => setShowPassword((visible) => !visible)} aria-label={showPassword ? "Ẩn mật khẩu" : "Hiện mật khẩu"} disabled={busy}>
                   {showPassword ? <EyeOff aria-hidden="true" /> : <Eye aria-hidden="true" />}
                 </button>
